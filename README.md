@@ -1,3 +1,8 @@
+> **Dépôt archivé le 2026-11-28.** `bathycore` continue dans [OpenBathy](https://github.com/margouilla/OpenBathy),
+> dossier [`libs/`](https://github.com/margouilla/OpenBathy/tree/main/libs), avec tout son historique. Ce dépôt est en lecture seule.
+> *Archived on 2026-11-28: `bathycore` continues in [OpenBathy](https://github.com/margouilla/OpenBathy)*
+> *([`libs/`](https://github.com/margouilla/OpenBathy/tree/main/libs)), with its full history. This repository is read-only.*
+
 # bathycore
 
 ## Français
